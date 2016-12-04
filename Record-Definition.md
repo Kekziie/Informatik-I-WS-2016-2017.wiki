@@ -14,3 +14,12 @@ für Record-Signatur {t} mit n Komponenten {c1} ... {c(n)}
     (: make-{t} ({t1} ... {t(n)} -> {t})
 
     (: {t}-{c(i)} ({t} -> {t(i)}))
+
+### Prozeduren für Record-Definitionen
+
+    (: {f} (... -> {t}))
+    (define {f}
+       (lambda (...)
+           (... (make-{t} ...) ...))
+
+Prozedur {f} die zusammengesetzte Daten der Signatur {t} konstruiert/ produziert -> Konstruktoraufruf für {t} muss enthalten sein
