@@ -14,4 +14,9 @@ Beispiel:
         (cond
           ((empty? xs) 0)
           ((pair? xs) (+ (first xs)
-                         (**list-sum** (rest xs))))))
+                         (list-sum (rest xs))))))
+
+## Rekursion über natürliche Zahlen
+eine natürliche Zahl (natural) ist entweder 0 (zero) oder der Nachfolger (succ) einer natürlichen Zahl
+
+\mathbb {N}  
