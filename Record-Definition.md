@@ -24,6 +24,16 @@ für Record-Signatur {t} mit n Komponenten {c1} ... {c(n)}
 
 Prozedur {f} die zusammengesetzte Daten der Signatur {t} konstruiert/ produziert -> Konstruktoraufruf für {t} muss enthalten sein
 
+    (: {f} ((mixed {t1} ... {t(n)}) -> ...))
+    (define {f}
+      (lambda (x)
+        (cond
+          (({t1}? x) ...)
+           ...
+          (({t(n)} x) ...))))
+
+Prozeduren, die gemischte Daten der Signaturen {t1} ... {t(n)} konsumieren
+
 ### Prädikat von Record-Definitionen
 Prädikat {t}? einer Record-Signatur {t} unterscheidet Werte der Signatur {t} von allen anderen Werten
 
