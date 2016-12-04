@@ -9,6 +9,7 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
 * Prädikate
 * Record-Definition
 * Reduktionsregeln
+* Rekursion
 * Signaturen
 * syntaktischer Zucker
 * Testfälle
