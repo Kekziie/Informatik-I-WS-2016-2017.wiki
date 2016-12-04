@@ -24,4 +24,14 @@ spezifizieren Signaturen für Parameter {p1}, {p2}, ... und Ergebniswert der Pro
 
 bei jeder Anwendung der Funktion {id}, wird auf Signaturverletzung geprüft
 
+### one-of
+lässt genau einen der n aufgezählten Werte zu
+
+    (one-of {e1} {e2} ... {e(n)})
+
+### mixed
+ist gültig für jeden Wert, der mindestens eine der Signaturen {t1} ... {t(n)} erfüllt
+
+    (mixed {t1} ... {t(n)})
+
 
