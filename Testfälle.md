@@ -18,3 +18,9 @@ bei Auswertung keinen Wert
 funktioniert gleich wie check-expect
 
 kann Fließkommazahlen vergleichen mit einer angegebener Abweichungsrate
+
+### check-error
+
+    (check-error {e} {msg})
+
+testet Programmabbruch mit Fehlermeldung {msg}
