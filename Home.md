@@ -4,7 +4,7 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
 * Fallunterscheidung
 * Konstruktionsanleitung
 * Programmabbruch
-* Prozeduren: Definition und lambda-Abstraktion
+* Prozeduren
 * Prädikate
 * Record-Definition
 * Reduktionsregeln
