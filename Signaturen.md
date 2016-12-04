@@ -34,4 +34,31 @@ ist gültig für jeden Wert, der mindestens eine der Signaturen {t1} ... {t(n)} 
 
     (mixed {t1} ... {t(n)})
 
+### predicate
+ist spezifischer (restriktiver) als Signatur {t}
+
+eine Signatur (predicate {p}) gilt für jeden Wert x mit Signatur {t} für den zusätzlich ({p} x) => #t gilt
+
+    (predicate {p})
+
+
+### neuen Signaturnamen bestimmen
+Einführung eines neuen Signaturnamens {new-t} für die Signatur {t}
+
+    (define {new-t}
+      (signature {t}))
+
+Beispiele:
+
+    (define farbe
+        (signature (one-of "karo" "herz" "pik" "kreuz"))
+
+
+    (define 1-to-4?
+        (lambda (x)
+           (<= 1 x 4)))
+
+    (define 1-to-4
+        (signature (predicate 1-to-4?))
+
 
