@@ -17,6 +17,26 @@ Beispiel:
                          (list-sum (rest xs))))))
 
 ## Rekursion über natürliche Zahlen
-eine natürliche Zahl (natural) ist entweder 0 (zero) oder der Nachfolger (succ) einer natürlichen Zahl
+Beispiel: Fakultätsfunktion n!
 
-\mathbb {N}  
+    (: factorial (natural -> natural))
+    (define factorial
+      (lambda (n)
+        (cond
+          ((= n 0) 1)
+          ((> n 0) (* (factorial (- n 1)) n)))
+
+Allgemeine Schablone:
+
+    (: {f} (natural -> {t}))
+    (define {f}
+      (lambda (n)
+        (cond
+          ((= n 0) ...)
+          ((> n 0) ... ({f} (- n 1)) ...))))
+
+eine Funktion, die nach der Schablone für Listen oder natürliche Zahlen geschrieben ist, terminiert immer (= liefert immer ein Ergebnis)
+
+Reduktion kann durchaus zur Konstruktion von Ausdrücken führen, die zunehmende Größe aufweisen
+
+(im Beispiel factorial bestimmt das Argument die Größe)
