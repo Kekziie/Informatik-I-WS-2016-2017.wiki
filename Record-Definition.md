@@ -23,3 +23,8 @@ für Record-Signatur {t} mit n Komponenten {c1} ... {c(n)}
            (... (make-{t} ...) ...))
 
 Prozedur {f} die zusammengesetzte Daten der Signatur {t} konstruiert/ produziert -> Konstruktoraufruf für {t} muss enthalten sein
+
+### Prädikat von Record-Definitionen
+Prädikat {t}? einer Record-Signatur {t} unterscheidet Werte der Signatur {t} von allen anderen Werten
+
+    (: {t}? (any -> boolean))
