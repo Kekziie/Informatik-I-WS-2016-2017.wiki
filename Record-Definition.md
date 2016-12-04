@@ -6,6 +6,7 @@ Record-Definition legt fest:
 * Liste von Selektoren
 
     (define-record-procedures {t}
+       
        make-{t}
        {t}?
        ({t}-{c1}
