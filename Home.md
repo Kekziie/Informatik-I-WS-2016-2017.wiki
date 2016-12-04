@@ -3,6 +3,7 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
 * Begriffserklärungen
 * Fallunterscheidung
 * Konstruktionsanleitung
+* Polymorphe Paare und Listen
 * Programmabbruch
 * Prozeduren
 * Prädikate
