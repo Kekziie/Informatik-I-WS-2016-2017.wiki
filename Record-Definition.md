@@ -12,6 +12,7 @@ Record-Definition legt fest:
            ...
            {t}-{c(n)}))
 
+
 {t} Signaturname, make-{t} Konstruktor, {t}? Prädikat, ({t}-{c1} ... {t}-{c(n)}) Liste der Selektoren (legt Komponenten -Anzahl,Reihenfolge,Name- fest)
 
 ### Signatur für Konstruktor und Selektor
