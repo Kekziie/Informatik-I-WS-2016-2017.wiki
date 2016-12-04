@@ -17,7 +17,7 @@ bei Auswertung keinen Wert
 * string
 * image
 
-### Prozedur-Signaturen
+## Prozedur-Signaturen
 spezifizieren Signaturen für Parameter {p1}, {p2}, ... und Ergebniswert der Prozedur
 
     (: {id} ({sig-p1} {sig-p2} ... -> {sig-Ergebnis}))
@@ -66,5 +66,20 @@ Beispiele:
     (: {f2} (1-to-4 -> real))
 
 ## polymorphe Signaturen
+Beispiel
+
+    (: id (%a -> %a))
+    (define id (lambda (x) x))
+
+    (: const (%a %b -> %a))
+    (define const (lambda (x y) x))
+
+    (: proj ((one-of 1 2) %a %b -> (mixed %a %b)))
+    (define proj
+      (lambda (i x y)
+         (cond ((= i 1) x)
+               ((= i 2) y))))
+
+eine polymorphe Signatur steht für alle Signaturen, in denen die Signaturvariablen konsistent durch konkrete Signaturen ersetzt werden
 
 
