@@ -24,3 +24,13 @@ kann Fließkommazahlen vergleichen mit einer angegebener Abweichungsrate
     (check-error {e} {msg})
 
 testet Programmabbruch mit Fehlermeldung {msg}
+
+### check-property
+
+   (check-property
+     (for-all (({id1} {signatur1})
+                ...
+              (({id(n)} {signatur(n)})
+          {expression}))
+
+Test erfolgreich, falls {expression} für beliebige Bindungen für {id1} ... {id(n)} immer #t ergibt
