@@ -53,6 +53,8 @@ Beispiele:
     (define farbe
         (signature (one-of "karo" "herz" "pik" "kreuz"))
 
+    (: {f} (natural -> farbe))
+
 
     (define 1-to-4?
         (lambda (x)
@@ -60,5 +62,7 @@ Beispiele:
 
     (define 1-to-4
         (signature (predicate 1-to-4?))
+
+    (: {f2} (1-to-4 -> real))
 
 
