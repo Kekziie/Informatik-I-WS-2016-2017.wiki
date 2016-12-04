@@ -1,18 +1,18 @@
 Welcome to the Informatik-I-WS-2016-2017 wiki!
 ## Inhaltsverzeichnis
-* Arithmetik
-* Begriffserklärungen
-* Bilder
-* Fallunterscheidung
+* Arithmetik (runden, Wurzel ziehen, ...)
+* Begriffserklärungen (Literale, REPL, ...)
+* Bilder (Kreise, Rechtecke, ...)
+* Fallunterscheidung (cond und if)
 * Konstruktionsanleitung
-* Polymorphe Paare und Listen
+* Polymorphe Paare und Listen 
 * Programmabbruch
-* Prozeduren
+* Prozeduren (define, lambda-Abstraktion, let, ...)
 * Prädikate
 * Record-Definition
 * Reduktionsregeln
 * Rekursion
-* Signaturen
+* Signaturen (one-of, mixed, predicate, ...)
 * syntaktischer Zucker
-* Testfälle
+* Testfälle (check-expect, check-property, ...)
 
