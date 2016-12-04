@@ -4,7 +4,7 @@
           ({test2} {e2})
            ...
           ({test(n)} {e(n)}))
-optional:
+optional am Schluss von (cond ... :
 
     (else {e(n+1)})
 
