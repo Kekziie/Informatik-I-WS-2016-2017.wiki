@@ -25,3 +25,6 @@ Beispiel:
 konstanter Wert, nicht weiter reduzierbar
 
 Beispiele: #t #f "abc" "Baum" 007 1/2 3.5
+
+### lexikalische Bindung
+das bindende Vorkommen eines Identifier {x} im Programmtext kann systematisch bestimmt werden: "von innen nach außen"
