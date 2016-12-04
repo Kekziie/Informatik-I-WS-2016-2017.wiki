@@ -24,4 +24,4 @@ Beispiel:
 ### Literal
 konstanter Wert, nicht weiter reduzierbar
 
-Beispiel:
+Beispiele: #t #f "abc" "Baum" 007 1/2 3.5
