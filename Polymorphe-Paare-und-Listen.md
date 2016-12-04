@@ -22,9 +22,8 @@
 
 ## Listen
 eine Liste von Werten der Signatur {t}, (list-of {t}) ist entweder
-* leer (Signatur empty-list) oder
-* ein Paar (Signatur pair-of) aus (einem Listenkopf (Signatur {t}) und einer Restliste (Signatur (list-of {t}))
-
+- leer (Signatur empty-list) oder
+- ein Paar (Signatur pair-of) aus (einem Listenkopf (Signatur {t}) und einer Restliste (Signatur (list-of {t}))
 
     (define list-of
       (lambda (t)
