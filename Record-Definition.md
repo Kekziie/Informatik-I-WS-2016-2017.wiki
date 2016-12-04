@@ -1,11 +1,4 @@
 ### Record-Definition
-Record-Definition legt fest:
-* Record-Signatur (Name)
-* Konstruktor (baut aus Komponenten ein Record)
-* Prädikat
-* Liste von Selektoren
-
-
        (define-record-procedures {t}
           make-{t}
           {t}?
