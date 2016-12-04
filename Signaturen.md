@@ -5,6 +5,8 @@ Signatur prüft, ob ein Name {id} an einen Wert einer angegebenen Sorte gebunden
 
 Signaturverletzungen werden protokolliert
 
+bei Auswertung keinen Wert
+
 ### eingebaute Signaturen
 * natural (Zahl 0 enthalten)
 * integer
