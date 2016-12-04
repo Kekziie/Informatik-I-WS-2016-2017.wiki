@@ -25,3 +25,17 @@ Wert der Lambda-Abstraktion #{procedure}
 
 bei Applikation der Lambda-Abstraktion führt zur Ersetzung aller vorkommenden Parameter im Rumpf durch die angegebenen konkreten Argumente
 
+### let
+Sprachlevel: Die Macht der Abstraktion
+ 
+mittels let lassen sich Werte an lokale Namen binden
+
+    (let (({id1} {e1})
+           ...
+          ({id(n)} {e(n)})))
+        {e}
+
+die Ausdrücke {e1} ... {e(n)} werden parallel ausgewertet -> {id1} ... {id(n)} können in {e} (und nur dort!!) verwendet werden
+
+nur lokale Verwendung, d.h. nicht außerhalb von (let ...)
+
