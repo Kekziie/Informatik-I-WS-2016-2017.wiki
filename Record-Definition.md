@@ -5,7 +5,7 @@ Record-Definition legt fest:
 * Prädikat
 * Liste von Selektoren
 
-     (define-record-procedures {t}
+    (define-record-procedures {t}
        make-{t}
        {t}?
        ({t}-{c1}
