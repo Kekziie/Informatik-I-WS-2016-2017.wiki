@@ -31,5 +31,16 @@ ein Paar (Signatur pair-of) aus (einem Listenkopf (Signatur {t}) und einer Restl
                            (pair-of t
                                     (list-of t))))))
 
+## Prozeduren über Listen
+
+    (: {f} ((list-of {t1}) -> {t2})))
+    (define {f}
+      (lambda (xs)
+        (cond
+          ((empty?? xs) ...)
+          ((pair? xs) ... (first xs) ... ({f} (rest xs)) ...))))
+
+Schablone für Funktion {f}, die Liste xs konsumiert
+
 
 
