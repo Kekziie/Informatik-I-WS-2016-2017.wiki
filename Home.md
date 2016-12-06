@@ -5,6 +5,7 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
 * Bilder (Kreise, Rechtecke, ...)
 * Fallunterscheidung (cond und if)
 * Konstruktionsanleitung
+* let & letrec
 * Polymorphe Paare und Listen 
 * Programmabbruch
 * Prozeduren (define, lambda-Abstraktion, let, ...)
