@@ -23,9 +23,10 @@ Definiere: M:={n∈N: P(n) gilt} Teilemenge von N
 
 (P5) Iduktionsaxiom für M
 
-Falls P(0) [Induktionsbasis] und ∀n:(P(n)=>P(succ(n))) dann ∀n∈N:P(n) [Induktionsschritt]
+Falls P(0) [Induktionsbasis] und ∀n:(P(n)=>P(succ(n))) [Induktionsschritt], dann ∀n∈N:P(n) 
 
-Beispiel: Jedes f, das sich an die Schablone für Funktionen über natürliche Zahlen hält liefert immer ein Ergebnis (terminiert immer)
+# Beispiel 
+Jedes f, das sich an die Schablone für Funktionen über natürliche Zahlen hält liefert immer ein Ergebnis (terminiert immer)
 
 Sei (: f (natural -> %a) als definiert durch
 
@@ -46,5 +47,29 @@ Beweis:
 
 1) Induktionsbasis P(0)
 
-f(0) 
+f(0) => (if (= 0 0) basis ...) => (if #t basis ...) => basis
+
+2) Induktionsschritt ∀n:(P(n)=>P(n+1))
+
+(f n+1) => (if (= n+1 0) ... (step ...)) => (if #f ... (step ...))
+
+        => (step (f (- n+1 1)) n+1) => (step (f n) n+1) => (step R n+1) terminiert
+
+## Definition Listen
+die Menge M* (=Listen mit Elementen aus M (list-of M)) ist induktiv definiert
+
+(L1) empty∈M*
+
+(L2) ∀x∈M, xs∈M*: (make-pair x xs)∈M*
+
+(L3) Nichts sonst in M*
+
+# Schema der Listeninduktion
+Sei P(xs) eine Eigenschaft von Listen über M:
+
+    (: P ((list-of M) -> boolean))
+
+Falls P(empty) [Induktionsbasis] und ∀x∈M, xs∈M*:(P(xs)=>P(make-pair x xs)) [Induktionsschritt], dann ∀xs∈M*:P(xs)
+
+
  
