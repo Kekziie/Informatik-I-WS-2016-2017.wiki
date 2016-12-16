@@ -4,6 +4,7 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
 * Begriffserklärungen (Literale, REPL, ...)
 * Bilder (Kreise, Rechtecke, ...)
 * Fallunterscheidung (cond und if)
+* H.O.P. High Order Procedures
 * Konstruktionsanleitung
 * let & letrec
 * Polymorphe Paare und Listen 
