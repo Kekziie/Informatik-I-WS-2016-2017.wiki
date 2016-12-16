@@ -16,6 +16,16 @@ Beispiel:
           ((pair? xs) (+ (first xs)
                          (list-sum (rest xs))))))
 
+Allgemeine Schablone für Funktion {f}, die Liste xs konsumiert:
+
+    (: {f} ((list-of {t1}) -> {t2}))
+    (define {f}
+      (lambda (xs)
+        (cond
+          ((empty? xs) ...)
+          ((pair? xs) ... (first xs)
+                      ... ({f} (rest xs)) ...))))
+
 ## Rekursion über natürliche Zahlen
 Beispiel: Fakultätsfunktion n!
 
