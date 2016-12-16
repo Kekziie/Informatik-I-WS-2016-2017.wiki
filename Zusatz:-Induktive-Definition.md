@@ -12,7 +12,7 @@
 
 für jede Menge M Teilmenge von N: Falls 0∈M und  ∀n:(n∈M=>succ(n)∈M), dann ist M=N
 
-# Beweisschema der vollständigen Induktion
+### Beweisschema der vollständigen Induktion
 Sie P(n) ist eine Eigenschaft einer Zahl n∈N (Prädikat)
 
      (: P (natural -> boolean))
@@ -25,7 +25,7 @@ Definiere: M:={n∈N: P(n) gilt} Teilemenge von N
 
 Falls P(0) [Induktionsbasis] und ∀n:(P(n)=>P(succ(n))) [Induktionsschritt], dann ∀n∈N:P(n) 
 
-# Beispiel 
+### Beispiel 
 Jedes f, das sich an die Schablone für Funktionen über natürliche Zahlen hält liefert immer ein Ergebnis (terminiert immer)
 
 Sei (: f (natural -> %a) als definiert durch
@@ -64,7 +64,7 @@ die Menge M* (=Listen mit Elementen aus M (list-of M)) ist induktiv definiert
 
 (L3) Nichts sonst in M*
 
-# Schema der Listeninduktion
+### Schema der Listeninduktion
 Sei P(xs) eine Eigenschaft von Listen über M:
 
     (: P ((list-of M) -> boolean))
