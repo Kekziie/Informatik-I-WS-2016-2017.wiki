@@ -16,4 +16,5 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
 * Signaturen (one-of, mixed, predicate, ...)
 * syntaktischer Zucker
 * Testfälle (check-expect, check-property, ...)
+* Zusatz: Induktive Definition
 
