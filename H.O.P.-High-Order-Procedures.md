@@ -57,4 +57,13 @@ Ausgabe: im allg. keine Liste (etwa %b)
          ((empty? xs) z)
          ((pair? xs) (c (first xs)
                         (foldr z c (rest xs)))))))
+
+### Beispiel
+Reduktion von xs
+
+    (: sum ((list-of number) -> number))
+
+    (define sum
+      (lambda (xs)
+         (foldr 0 + xs)))
  
