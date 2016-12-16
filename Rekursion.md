@@ -40,3 +40,30 @@ eine Funktion, die nach der Schablone für Listen oder natürliche Zahlen geschr
 Reduktion kann durchaus zur Konstruktion von Ausdrücken führen, die zunehmende Größe aufweisen
 
 (im Beispiel factorial bestimmt das Argument die Größe)
+
+## Endrekursion
+Reduktion kann durchaus zur Konstruktion von Ausdrücken führen, die zunehmende Größe aufweisen (für factorial bestimmt das Argument die Größe)
+
+Wenn möglich erzeugt man einen Reduktionsprozess, bei dem ein konstanter Platzverbrauch -unabhängig von Funktionsargumenten- zu sehen ist
+
+Idee:schleifen des Zwischenergebnisses in einem akkumulierendem Argument durch die Berechechnung, sodass der Akkumulator am Ende das Endergebnis enthält
+
+    (: fac-worker (natural natural -> natural))
+
+    (define fac-worker
+      (lambda (n acc)
+        (cond
+          ((= n 0) acc)
+          ((> n 0) (fac-worker (- n 1) (* acc n)))))))
+
+    (: fac (natural -> natural))
+
+    (define fac
+      (lambda (n)
+        (fac-worker n 1)))
+
+Ein Reduktionsprozess ist iterativ, falls seine Größe konstant ist, z.B. fac-worker ist iterativ, weil der rekursive Aufruf ersetzt den aktuell reduzierten Ausdruck vollständig. Es gibt keinen Kontext (ungebundenen Ausdruck), der auf das Ergebnis des rekursiven Aufrufs "wartet".
+
+Ein Prozeduraufruf ist endrekursiv (tail call), wenn er keinen Kontext besitzt.
+
+Prozeduren, die nur endrekurive Prozedureaufrufe enthalten. heißen selbst endrekursiv.
