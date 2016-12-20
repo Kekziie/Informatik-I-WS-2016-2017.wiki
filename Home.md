@@ -1,5 +1,6 @@
 Welcome to the Informatik-I-WS-2016-2017 wiki!
 ## Inhaltsverzeichnis
+* Animation
 * Arithmetik (runden, Wurzel ziehen, ...)
 * Begriffserklärungen (Literale, REPL, ...)
 * Bilder (Kreise, Rechtecke, ...)
