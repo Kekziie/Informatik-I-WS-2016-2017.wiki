@@ -6,6 +6,7 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
 * Bilder (Kreise, Rechtecke, ...)
 * Fallunterscheidung (cond und if)
 * H.O.P. High Order Procedures
+* Komposition von Funktionen
 * Konstruktionsanleitung
 * let & letrec
 * Polymorphe Paare und Listen 
