@@ -5,9 +5,9 @@ von Haskell B. Curry und Moses Schönfinkel
                             Anwendung auf zwei Argumente (Signatur %a,%b)
     (%a %b -> %c) --------------------------------------------------------------------> %c
       /         ^
-      \         /                                                                %c = %c
-      / curry   \ uncurry                                                 Schönfinkel Isomorphismus
-      \         /                                                         (uncurry (curry f)) = f
+      \         /                                                             %c = %c
+      / curry   \ uncurry                                            Schönfinkel Isomorphismus
+      \         /                                                    (uncurry (curry f)) = f
       v         \
      (%a -> (%b -> %c)) -------------------------> (%b -> %c) -------------------------> %c
                         Anwendung auf ein Argument            Anwendung auf ein Argument                                           
