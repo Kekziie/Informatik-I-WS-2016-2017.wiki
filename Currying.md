@@ -13,11 +13,7 @@ von Haskell B. Curry und Moses Schönfinkel
                         Anwendung auf ein Argument            Anwendung auf ein Argument                                           
                               (Signatur %a)                          (Signatur %b)
 
-
-* Currying: Anwendung einer Funktion auf ihr erstes Argument liefert eine Funktion der restlichen Argumente
-* jede n-stellige Funktion lässt sich in eine alternative **curried** Variante transformieren, die in n-Schritten jeweils nur ein Argument konsumiert : curry /Gegemrichtung: uncurry
-
-      (: curry ((%a %b -> %c) -> (%a -> (%b -> %c))))
+ (: curry ((%a %b -> %c) -> (%a -> (%b -> %c))))
 
       (define curry
         (lambda (f)
@@ -32,3 +28,8 @@ von Haskell B. Curry und Moses Schönfinkel
         (lambda (f)
           (lambda (x y)
              ((f x) y))))
+
+* Currying: Anwendung einer Funktion auf ihr erstes Argument liefert eine Funktion der restlichen Argumente
+* jede n-stellige Funktion lässt sich in eine alternative **curried** Variante transformieren, die in n-Schritten jeweils nur ein Argument konsumiert : curry /Gegemrichtung: uncurry
+
+     
