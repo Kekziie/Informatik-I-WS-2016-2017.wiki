@@ -13,7 +13,9 @@ von Haskell B. Curry und Moses Schönfinkel
                         Anwendung auf ein Argument            Anwendung auf ein Argument                                           
                               (Signatur %a)                          (Signatur %b)
 
- (: curry ((%a %b -> %c) -> (%a -> (%b -> %c))))
+
+
+      (: curry ((%a %b -> %c) -> (%a -> (%b -> %c))))
 
       (define curry
         (lambda (f)
