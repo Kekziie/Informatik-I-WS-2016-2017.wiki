@@ -4,6 +4,7 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
 * Arithmetik (runden, Wurzel ziehen, ...)
 * Begriffserklärungen (Literale, REPL, ...)
 * Bilder (Kreise, Rechtecke, ...)
+* Currying
 * Fallunterscheidung (cond und if)
 * H.O.P. High Order Procedures
 * Komposition von Funktionen
