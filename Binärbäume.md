@@ -16,6 +16,41 @@ Terminologie:
 
 ### Bäume sind DIE induktive Datenstruktur in der Informatik!!
 
+### Definition
+
+Ein Knoten (node) besitzt: einen linken Zweig (left-branch), eine Markierung (label) und einen rechten Zweig (right-branch)
+
+    (: make-node (%a %b %c -> (node-of %a %b %c)))
+    (: node-left-branch  ((node-of %a %b %c) -> %a))
+    (: node-label        ((node-of %a %b %c) -> %b))
+    (: node-right-branch ((node-of %a %b %c) -> %c))
+
+    (define-record-procedures-parametric node node-of
+       make-node
+       node?
+      (node-left-branch
+       node-label
+       node-right-branch))
+
+leerer Baum (the-empty-tree) besitzt keine weiteren Eigenschaften
+
+    (: make-empty-tree (-> the-empty-tree))
+
+    (define-record-procedures the-empty-tree
+      make-empty-tree
+      empty-tree?
+     ())
+
+    (: empty-tree the-empty-tree)
+    (define empty-tree (make-empty-tree))
+
+Signatur für Binärbäume (btree-of t) 
+
+    (define btree-of
+      (lambda (t)
+         (signature (mixed the-empty-tree
+                           (node-of (btree-of t) t (btree-of t))))))
+
 ### Tiefe (depth)
 Die Tiefe eines Binärbaumes t ist die maximale Länge eines Wege von der Wurzel bis zu einem leeren Teilbaum
 
