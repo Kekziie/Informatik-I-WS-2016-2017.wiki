@@ -1,1 +1,1 @@
-D
+Menge der Binärbäume T(M) über M ist induktiv definiert.
