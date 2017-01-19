@@ -41,6 +41,15 @@ eine Signatur (predicate {p}) gilt für jeden Wert x mit Signatur {t} für den z
 
     (predicate {p})
 
+### combined
+Mit combined kann man mehrere Signature kombinieren
+
+Beispiel: die Signatur (maybe-of t) erlaubt in diesem Beispiel nur ein Argument mit der Signatur t und einen Wert von 1 2 3 4 5 oder 6, d.h. das Argument muss hier zwei Signaturen, in einer kombiniert, erfüllen
+
+    (define maybe-of
+      (lambda (t)
+         (signature (combined t
+                              (one-of 1 2 3 4 5 6)))))
 
 ### neuen Signaturnamen bestimmen
 Einführung eines neuen Signaturnamens {new-t} für die Signatur {t}
