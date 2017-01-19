@@ -14,6 +14,7 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
 * Binärbäume
   - Tiefe (btree-depth)
   - Größe (btree-size)
+  - Listenfaltung (btree-fold)
 * Currying
 * Fallunterscheidung 
   - cond
