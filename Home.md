@@ -12,6 +12,8 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
   - Kreis
   - Rechteck
 * Binärbäume
+  - Tiefe (btree-depth)
+  - Größe (btree-size)
 * Currying
 * Fallunterscheidung 
   - cond
