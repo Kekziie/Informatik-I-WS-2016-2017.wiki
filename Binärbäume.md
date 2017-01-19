@@ -62,3 +62,16 @@ Die Tiefe eines Binärbaumes t ist die maximale Länge eines Wege von der Wurzel
           ((empty-tree? t) 0)
           ((node? t) (+ 1 (max (btree-depth (node-left-branch t))
                                (btree-depth (node-right-branch t))))))))
+
+### Größe (size)
+Die Größe eines Binärbaumes t ist seine Anzahl der Knoten.
+
+    (: btree-size ((btree-of %a) -> natural))
+
+    (define btree-size
+      (lambda (t)
+        (cond 
+          ((empty-tree? t) 0)
+          ((node? t) (+ (btree-size (node-left-branch t))
+                        1
+                       (btree-size (node-right-branch t)))))))
