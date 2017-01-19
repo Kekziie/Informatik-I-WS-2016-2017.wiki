@@ -16,6 +16,9 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
 * Fallunterscheidung 
   - cond
   - if
+* Funktionen im Sprachlevel
+  - and/ or
+  - append, length, ...
 * H.O.P. High Order Procedures 
   - filter
   - map
