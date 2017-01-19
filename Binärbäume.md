@@ -75,3 +75,29 @@ Die Größe eines Binärbaumes t ist seine Anzahl der Knoten.
           ((node? t) (+ (btree-size (node-left-branch t))
                         1
                        (btree-size (node-right-branch t)))))))
+
+### Listenfaltung (btree-fold) 
+Tree-Transformer für Bäume t:
+
+    (: btree-fold (%b (%b %a %b -> %b) (btree-of %a) -> %b))
+
+    (define btree-fold
+      (lambda (z c t)
+        (cond 
+          ((empty-tree? t) z)
+          ((node? t) (c (btree-fold z c (node-left-branch t))
+                        (node-label t)
+                        (btree-fold z c (node-right-branch t)))))))
+
+### Markierung links-außen (leftmost)
+Bestimme die Markierung lm links-außen im Baum t (oder empty, falls t leer ist)
+
+    (: leftmost ((btree-of %a) -> (list-of %a)))
+
+    (define leftmost
+       (lambda (t)
+          (btree-fold empty
+                      (lambda (l1 x l2) (if (empty? l1) 
+                                            (list x)
+                                            l1))
+                      t)))
