@@ -16,6 +16,8 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
   - Größe (btree-size)
   - Listenfaltung (btree-fold)
 * Currying
+  - curry
+  - uncurry
 * Fallunterscheidung 
   - cond
   - if
