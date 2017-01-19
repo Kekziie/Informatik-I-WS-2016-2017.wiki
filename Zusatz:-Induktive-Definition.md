@@ -76,7 +76,7 @@ Sei P(t) eine Eigenschaft von Binärbäumen t∈T(M), also (: P ((btree-of M) ->
 
 Falls P(empty-tree) [Induktionsbasis] und ∀x∈M,l∈T(M),r∈T(M): P(l) and P(r) => P((make-node l x r)) [Induktionsschritt] dann ∀t∈T(M):P(t).
 
-Beispiel: Zusammenhang zwischen Größe (btree-size) und Tiefe (btree-depth) eines Binärbaumes t:
+Beispiel: Zusammenhang zwischen Größe (btree-size) und Tiefe (btree-depth) eines Binärbaumes t (für (btree-size)- und (btree-depth)-Definition siehe Kapitel Binärbäume)
 
 P(t) = (btree-depth t) <= (btree-size t) <= 2^(btree-depth t) -1
 
