@@ -71,7 +71,7 @@ Sei P(xs) eine Eigenschaft von Listen über M:
 
 Falls P(empty) [Induktionsbasis] und ∀x∈M, xs∈M*:(P(xs)=>P(make-pair x xs)) [Induktionsschritt], dann ∀xs∈M*:P(xs)
 
-### Induktion über Binärbäume
+## Induktion über Binärbäume
 Sei P(t) eine Eigenschaft von Binärbäumen t∈T(M), also (: P ((btree-of M) -> boolean)).
 
 Falls P(empty-tree) [Induktionsbasis] und ∀x∈M,l∈T(M),r∈T(M): P(l) and P(r) => P((make-node l x r)) [Induktionsschritt] dann ∀t∈T(M):P(t).
