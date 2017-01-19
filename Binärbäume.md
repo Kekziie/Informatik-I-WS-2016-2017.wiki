@@ -108,8 +108,19 @@ Ein Tiefdurchlauf eines Baumes t sammelt die Markierungen jedes Knoten n in t au
 
 Je nachdem, ob x (a) zwischen, (b) vor, (c) nach den Markierungen von l,r eingeordnet wird, erhält man ein
 
-(a) inorder traversal
+(a) inorder traversal    (1)(2)(3)
 
-(b) preorder traversal
+(b) preorder traversal   (2)(1)(3)
 
-(c) postorder traversal.
+(c) postorder traversal. (1)(3)(2)
+
+    (: inorder ((btree-of %a) -> (list-of %a))
+
+    (define inorder
+       (lambda (t)
+          (btree-fold empty
+                      (lambda (xs1 x xs2) (append 
+                                               xs1             ; (1)
+                                               (list x)        ; (2)
+                                               xs2))           ; (3)
+                      t)))
