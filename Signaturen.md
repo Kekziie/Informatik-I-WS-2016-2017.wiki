@@ -46,9 +46,9 @@ Mit combined kann man mehrere Signaturen kombinieren
 
     (combined {signature1} ... {signature(n)})
 
-Beispiel: die Signatur (maybe-of t) erlaubt in diesem Beispiel nur ein Argument mit der Signatur t und einen Wert von 1 2 3 4 5 oder 6, d.h. das Argument muss hier zwei Signaturen, in einer kombiniert, erfüllen
+Beispiel: die Signatur (pips t) erlaubt in diesem Beispiel nur ein Argument mit der Signatur t und einen Wert von 1 2 3 4 5 oder 6, d.h. das Argument muss hier zwei Signaturen, in einer kombiniert, erfüllen (sinnvoll wäre t=natural zu wählen (pips natural))
 
-    (define maybe-of
+    (define pips
       (lambda (t)
          (signature (combined t
                               (one-of 1 2 3 4 5 6)))))
