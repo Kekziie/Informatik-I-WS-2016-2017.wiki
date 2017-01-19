@@ -54,7 +54,15 @@ Funktion gibt Element einer Liste an der Stelle n aus (wobei das erste Element a
     (list-ref (list 1 2 3) 1) --> 2
 
 ### Higher Order Procedure
+map wendet Funktion f auf alle Elemente von der Liste xs an (siehe auch Kapitel: H.O.P.)
 
+    (: map ((%a -> %b) (list-of %a) -> (list-of %b))
+    (map (lambda (x) (+ x 1)) (list 1 2 3)) --> (list 2 3 4)
+
+fold transformiert Listen (Listenfaltung /list folding) (siehe auch Kapitel: H.O.P.)
+
+    (: fold (%b (%a %b -> %b) (list-of %a) -> %b))
+    (fold 0 + (list 1 2 3)) --> 6
 
 
 
