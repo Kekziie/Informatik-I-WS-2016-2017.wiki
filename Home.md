@@ -22,6 +22,7 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
 * Funktionen im Sprachlevel
   - and/ or
   - append, length, ...
+  - map, fold, ...
 * H.O.P. High Order Procedures 
   - filter
   - map
