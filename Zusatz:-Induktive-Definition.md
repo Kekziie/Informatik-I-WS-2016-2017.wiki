@@ -71,5 +71,41 @@ Sei P(xs) eine Eigenschaft von Listen über M:
 
 Falls P(empty) [Induktionsbasis] und ∀x∈M, xs∈M*:(P(xs)=>P(make-pair x xs)) [Induktionsschritt], dann ∀xs∈M*:P(xs)
 
+### Induktion über Binärbäume
+Sei P(t) eine Eigenschaft von Binärbäumen t∈T(M), also (: P ((btree-of M) -> boolean)).
+
+Falls P(empty-tree) [Induktionsbasis] und ∀x∈M,l∈T(M),r∈T(M): P(l) and P(r) => P((make-node l x r)) [Induktionsschritt] dann ∀t∈T(M):P(t).
+
+Beispiel: Zusammenhang zwischen Größe (btree-size) und Tiefe (btree-depth) eines Binärbaumes t:
+
+P(t) = (btree-depth t) <= (btree-size t) <= 2^(btree-depth t) -1
+
+1) Induktionsbasis: P(empty-tree)
+
+(btree-size empty-tree) => 0
+
+                        = 2^0 -1 
+
+                        <= 2^(btree-depth empty-tree) -1
+
+2) Induktionsschritt: P(l) and P(r) => P((make-node l x r)) 
+
+   (btree-size (make-node l x r))
+
+=> (btree-size l) + 1 + (btree-size r)
+
+<= 2^(btree-depth l) -1 + 1 +2^(btree-depth r) -1
+
+= 2^(btree-depth l) + 2^(btree-depth r) -1
+
+<= 2* max(2^(btree-depth l),2^(btree-depth r)) -1
+
+=  2*2^max((btree-depth l),(btree-depth r)) -1
+
+=  2^1+max((btree-depth l),(btree-depth r)) -1
+
+<= 2^(btree-depth (make-node l x r)) -1
+
+
 
  
