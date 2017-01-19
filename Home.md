@@ -44,6 +44,7 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
   - one-of
   - mixed
   - predicate
+  - combined
 * Streams
 * syntaktischer Zucker
 * Testfälle 
