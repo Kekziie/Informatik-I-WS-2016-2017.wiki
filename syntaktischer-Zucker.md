@@ -22,3 +22,9 @@ verschiedene Schreibweisen mit gleicher Funktionalität
                           ...
                           (make-pair {e(n)}
                                      empty)))
+
+====
+
+    (delay {e})  
+
+    (lambda () e)
