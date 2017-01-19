@@ -26,4 +26,15 @@ syntaktischer Zucker: (delay {e}) <=> (lambda () e)
 
 (force {p}): erzwinge Auswertung des Promise {p}, liefere Wert des verzögerten Ausdrucks
 
-### Sieb des Eratosthenes (Generierung **aller** Primzahlen)
+### Sieb des Eratosthenes (Generierung aller Primzahlen)
+Stream Programm
+
+(1) starte mit dem Stream str der Zahlen 2,3,4,...
+
+(2) die erste Zahl n in str ist eine Primzahl
+
+(3) streichen von allen Vielfachen von n im Stream str
+
+(4) weiter bei (2)
+
+(siehe Funktion in Beispielen)
