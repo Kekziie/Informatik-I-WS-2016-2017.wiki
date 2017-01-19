@@ -25,3 +25,5 @@ syntaktischer Zucker: (delay {e}) <=> (lambda () e)
           (p)))
 
 (force {p}): erzwinge Auswertung des Promise {p}, liefere Wert des verzögerten Ausdrucks
+
+### Sieb des Eratosthenes (Generierung **aller** Primzahlen)
