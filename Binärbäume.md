@@ -101,3 +101,15 @@ Bestimme die Markierung lm links-außen im Baum t (oder empty, falls t leer ist)
                                             (list x)
                                             l1))
                       t)))
+
+## Baumdurchläufe
+### Tiefdurchlauf (depth-first-traversal)
+Ein Tiefdurchlauf eines Baumes t sammelt die Markierungen jedes Knoten n in t auf. Die Markierungen der Teilbäume l,r des Knotens n=(make-node l x r) werden vor x eingesammelt.
+
+Je nachdem, ob x (a) zwischen, (b) vor, (c) nach den Markierungen von l,r eingeordnet wird, erhält man ein
+
+(a) inorder traversal
+
+(b) preorder traversal
+
+(c) postorder traversal.
