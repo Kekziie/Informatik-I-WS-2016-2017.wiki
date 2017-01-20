@@ -9,7 +9,7 @@ verschiedene Schreibweisen mit gleicher Funktionalität
 
 =====
 
-    (let (({id1} {e1}) ... ({id(n)} {e(n)}))) {e}
+    (let (({id1} {e1}) ... ({id(n)} {e(n)})) {e})
 
     ((lambda ({id1} ... {id(n)}) {e}) {e1} ... {e(n)})
 
