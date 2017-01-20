@@ -82,11 +82,13 @@ P(t) = (btree-depth t) <= (btree-size t) <= 2^(btree-depth t) -1
 
 1) Induktionsbasis: P(empty-tree)
 
-(btree-size empty-tree) => 0
+(btree-size empty-tree) 
 
-                        = 2^0 -1 
+=> 0
 
-                        <= 2^(btree-depth empty-tree) -1
+= 2^0 -1 
+
+<= 2^(btree-depth empty-tree) -1
 
 2) Induktionsschritt: P(l) and P(r) => P((make-node l x r)) 
 
