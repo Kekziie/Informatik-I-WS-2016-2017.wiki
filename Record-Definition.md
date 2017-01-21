@@ -8,6 +8,13 @@
 
 {t} Signaturname, make-{t} Konstruktor, {t}? Prädikat, ({t}-{c1} ... {t}-{c(n)}) Liste der Selektoren (legt Komponenten -Anzahl,Reihenfolge,Name- fest)
 
+### Daten-Definition
+
+    (define {id}
+      (make-{t} ... ... ...))
+
+Definition einer Datei eines Records wird mit dem Konstruktor make-{t} eingeleitet. Es werden Werte für die jeweilige Selektoren, natürlich auch der Signatur entsprechend, eingesetzt.
+
 ### Signatur für Konstruktor und Selektor
 für Record-Signatur {t} mit n Komponenten {c1} ... {c(n)}
 
