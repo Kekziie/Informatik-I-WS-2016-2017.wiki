@@ -51,6 +51,7 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
   - mixed
   - predicate
   - combined
+* Sprachebenen
 * Streams
 * syntaktischer Zucker
 * Testfälle 
