@@ -141,6 +141,7 @@ Idee: Gegeben sei eine Liste ts von Bäumen
 (Hinweis: Man braucht Definition von flatten und filter)
 
 Breitendurchlauf für die Liste der Bäume ts
+
     (: traverse ((list-of (btree-of %a)) -> (list-of %a)))
     (define traverse
       (lambda (ts)
@@ -149,6 +150,7 @@ Breitendurchlauf für die Liste der Bäume ts
                                     (traverse (subtrees ts)))))))
 
 Liste der Wurzelmarkierungen der nicht-leeren Bäume in ts
+
     (: roots ((list-of (btree-of %a)) -> (list-of %a)))
     (define roots
        (lambda (ts)
@@ -156,6 +158,7 @@ Liste der Wurzelmarkierungen der nicht-leeren Bäume in ts
                (filter node? ts))))
 
 Liste der Teilbäume der nicht-leeren Bäume in ts
+
     (: subtrees ((list-of (btree-of %a)) -> (list-of (btree-of %a))))
     (define subtrees
        (lambda (ts)
@@ -165,6 +168,7 @@ Liste der Teilbäume der nicht-leeren Bäume in ts
                 (filter node? ts)))))
 
 Breitendurchlauf für den Baum t
+
     (: levelorder ((btree-of %a) -> (list-of %a)))
     (define levelorder
       (lambda (t)
