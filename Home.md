@@ -55,6 +55,9 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
   - combined
 * Sprachebenen
 * Streams
+  - promise
+  - delay
+  - force
 * syntaktischer Zucker
 * Testfälle 
   - check-expect
