@@ -15,7 +15,7 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
   - Tiefe (btree-depth)
   - Größe (btree-size)
   - Listenfaltung (btree-fold)
-  - Tiefdurchlauf (depth-first-traversal)
+  - Tiefendurchlauf (depth-first-traversal)
   - Breitendurchlauf (breath-first-traversal)
 * Currying
   - curry
