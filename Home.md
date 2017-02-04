@@ -35,6 +35,7 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
   - compose
   - repeat
 * Konstruktionsanleitung
+* Lambda-Kalkül und Beta-Reduktion
 * let & letrec
 * Polymorphe Paare und Listen 
   - make-pair
