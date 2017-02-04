@@ -12,3 +12,9 @@ Ein geocode besteht aus:
 * Südwestecke (southwest)
 * Typ (type)
 * Genauigkeit (accuracy)
+
+## image2.rkt
+
+## starwars.rkt
+
+## universe.rkt
