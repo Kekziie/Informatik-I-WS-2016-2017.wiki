@@ -38,3 +38,42 @@ E2 = (**x** (λx._x_))
 * bound(E2) = {_x_}
 
 ## β-Reduktion
+Die Anwendung einer Funktion (= λ-Abstraktion) auf ein Argument wird im λ-Kalkül durch β-Reduktion ( --β--> ) beschrieben. Die Applikation ((λx.e1) e2) wird druchgeführt, indem
+
+(1) eine Kopie des Rumpfes e1 hergestellt wird und
+
+(2) alle freien Vorkommen von v in e1 durch e2 ersetzt werden
+
+### Beispiele
+
+           ((λx. (* ((λx. (+ x a)) b) x)) c)
+    --β--> (* ((λx. (+ x a)) b) c)
+    --β--> (* (+ b a) c)
+=====
+           ((λx.apfel) baum)
+    --β--> apfel
+=====
+           ((λx. ((λy. (* y x)) a)) b)
+    --β--> ((λy. (* y b)) a)
+    --β--> (* a b)
+=====
+           ((λf. (f c)) (λx. (+ x a)))
+    --β--> ((λx. (+ x a)) c)
+    --β--> (+ c a)
+
+### Definition
+((λx.e) a) --β--> e[x→a] 
+
+(e ist Kopie des Rumpfes, [x→a] meint: "ersetze freie Vorkommen von x in e durch a")
+
+(1) x[x→a] = a
+
+(2) v[x→a] = v
+
+(3) (e1 e2)[x→a] = (e1[x→a] e2[x→a])
+
+(4) (λx.e)[x→a] = (λx.e)
+
+(5) (λv.e)[x→a] = (λv.e[x→a]) falls v nicht frei von a
+
+(6) (λv.e)[x→a] = (λv'.e[v→v'])[x→a] sonst; (v' neuer Variablenname)
