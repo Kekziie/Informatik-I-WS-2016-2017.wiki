@@ -36,6 +36,9 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
   - repeat
 * Konstruktionsanleitung
 * Lambda-Kalkül und Beta-Reduktion
+  - λ-Kalkül 
+  - freie/gebundene Varibalen
+  - β-Reduktion
 * let & letrec
 * Polymorphe Paare und Listen 
   - make-pair
