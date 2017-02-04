@@ -63,6 +63,7 @@ Welcome to the Informatik-I-WS-2016-2017 wiki!
   - delay
   - force
 * syntaktischer Zucker
+* Teachpacks
 * Testfälle 
   - check-expect
   - check-property
